@@ -222,4 +222,4 @@ The Streamlit dashboard (`dashboard/app.py`) provides:
 - **Institution:** Lovely Professional University (LPU), Punjab, India
 - **Department:** Department of Computer Science and Engineering
 - **Faculty Guide:** Mrs. Priyanka
-- **Student Details:** Ranadheer Veldi | Reg No: 12312214 | Roll No: 52 | Section: K2P23EZ
+- **Student Details:**    Ranadheer Veldi | Reg No: 12312214 | Roll No: 52 | Section: K2P23EZ
